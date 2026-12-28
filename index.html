@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FLO Meme Protection Zone | RanchiMall</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@500;700&family=Roboto:wght@400;500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body data-theme="light">
+  <div id="toast_container" aria-live="polite"></div>
+
+  <header id="main_header">
+    <div class="flex align-items-center gap-0-5">
+      <svg id="main_header__logo" class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <path
+          d="M20.46,21.32C20,19.78,18.6,18.59,15.3,17a12.67,12.67,0,0,1-2.64-1.56,4.27,4.27,0,0,1-.79-1,2.6,2.6,0,0,1,0-1.41c.24-.68.49-1,2.43-2.85a7.18,7.18,0,0,0,2.09-2.92,4.25,4.25,0,0,0,0-1.77,6.52,6.52,0,0,0-2.85-3.11c-.56-.36-.81-.4-.81-.15a2.33,2.33,0,0,1-.18.45L12.4,3l-.53-.36c-.28-.21-.64-.41-.77-.49s-.46-.11-.46,0a6.21,6.21,0,0,1-.37.83s-.08,0-.17-.08c-1.15-.83-1.64-1-1.64-.73A7.33,7.33,0,0,1,7.7,3.65C6.48,5.68,5.24,6.7,4,6.7c-.56,0-.54,0-.37.64s.2.58.68.43a3.37,3.37,0,0,0,1.09-.54.86.86,0,0,1,.3-.17,1.34,1.34,0,0,1,.13.39.79.79,0,0,0,.17.4A3.5,3.5,0,0,0,7.37,7.3L7.8,7l.09.34c.12.45.19.51.62.39a4.25,4.25,0,0,0,2.17-1.54l.38-.45,0,.39A5.92,5.92,0,0,1,8.89,9.54L7.67,10.71c-2,1.93-1.89,3.51.37,5a27.41,27.41,0,0,0,2.89,1.51c.17.07.62.32,1,.54C14,19,15,20.23,15,21.48a2,2,0,0,0,0,.49h0c0,.05,0,.05.56-.1a1.89,1.89,0,0,0,.53-.21,2.41,2.41,0,0,0-.34-1.15,7.05,7.05,0,0,0-1.68-1.77,21.91,21.91,0,0,0-3.2-1.83A9.53,9.53,0,0,1,8.16,15.2a2.18,2.18,0,0,1-.74-1.55C7.42,12.79,7.86,12,9,11c1.77-1.64,2.45-2.45,2.92-3.55a2.28,2.28,0,0,0,.26-1.26A2,2,0,0,0,12,5.06l-.2-.45L12,4.3l.28-.49.09-.18L12.6,4a3.69,3.69,0,0,1,.61,1.76A3.47,3.47,0,0,1,12.94,7l-.09.25s-.21.37-.41.69A17.78,17.78,0,0,1,9.91,10.6c-1.07,1-1.43,1.62-1.47,2.47a2.05,2.05,0,0,0,.7,1.73,10.47,10.47,0,0,0,3.28,2.08c2.28,1.13,3.26,1.81,4,2.73a2.94,2.94,0,0,1,.74,1.75,1.26,1.26,0,0,0,.09.57.48.48,0,0,0,.26,0l.51-.13.29-.08,0-.28c-.13-1-1-2-2.47-3a25.52,25.52,0,0,0-3.26-1.77,8.59,8.59,0,0,1-2.23-1.43,2.09,2.09,0,0,1-.5-2.62c.26-.53.5-.83,2.35-2.6,1.51-1.45,2.15-2.58,2.15-3.79A3.67,3.67,0,0,0,13,3.48a3,3,0,0,1-.4-.42A1.85,1.85,0,0,1,13,2.33a6.74,6.74,0,0,1,1.83,1.73,2.62,2.62,0,0,1,.47,1.68,3,3,0,0,1-.55,1.84c-.45.78-.79,1.14-2.67,2.93a5.56,5.56,0,0,0-1.3,1.64,1.77,1.77,0,0,0-.21,1,1.76,1.76,0,0,0,.19.92,6.28,6.28,0,0,0,2.9,2.34,21.6,21.6,0,0,1,3.66,2c1.35,1,2,2,2,3a1.06,1.06,0,0,0,.05.47,2.83,2.83,0,0,0,1-.24C20.56,21.68,20.56,21.66,20.46,21.32Z" />
+      </svg>
+      <div>
+        <div class="header__company-name">RanchiMall</div>
+        <div class="header__app-tag">FLO Meme Protection Zone</div>
+      </div>
+    </div>
+
+    <div class="header__metrics">
+      <span class="weight-700">Inflow: <span id="header_inflow">$0.00</span></span>
+      <span class="header__metric-divider"></span>
+      <span class="weight-700">Outflow: <span id="header_outflow">$0.00</span></span>
+    </div>
+
+    <div class="dropdown">
+      <button id="profile_button" type="button" aria-label="Settings">
+        <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <path
+            d="M19.14,12.94c0.04-0.3,0.06-0.61,0.06-0.94c0-0.32-0.02-0.64-0.07-0.94l2.03-1.58c0.18-0.14,0.23-0.41,0.12-0.61 l-1.92-3.32c-0.12-0.22-0.37-0.29-0.59-0.22l-2.39,0.96c-0.5-0.38-1.03-0.7-1.62-0.94L14.4,2.81c-0.04-0.24-0.24-0.41-0.48-0.41 h-3.84c-0.24,0-0.43,0.17-0.47,0.41L9.25,5.35C8.66,5.59,8.12,5.92,7.63,6.29L5.24,5.33c-0.22-0.08-0.47,0-0.59,0.22L2.74,8.87 C2.62,9.08,2.66,9.34,2.86,9.48l2.03,1.58C4.84,11.36,4.8,11.69,4.8,12s0.02,0.64,0.07,0.94l-2.03,1.58 c-0.18,0.14-0.23,0.41-0.12,0.61l1.92,3.32c0.12,0.22,0.37,0.29,0.59,0.22l2.39-0.96c0.5,0.38,1.03,0.7,1.62,0.94l0.36,2.54 c0.05,0.24,0.24,0.41,0.48,0.41h3.84c0.24,0,0.44-0.17,0.47-0.41l0.36-2.54c0.59-0.24,1.13-0.56,1.62-0.94l2.39,0.96 c0.22,0.08,0.47,0,0.59-0.22l1.92-3.32c0.12-0.22,0.07-0.47-0.12-0.61L19.14,12.94z M12,15.6c-1.98,0-3.6-1.62-3.6-3.6 s1.62-3.6,3.6-3.6s3.6,1.62,3.6,3.6S13.98,15.6,12,15.6z" />
+        </svg>
+      </button>
+      <ul id="profile_dropdown" class="dropdown__panel hidden">
+        <li class="flex align-items-center space-between">
+          <span class="weight-700">Dark theme</span>
+          <label class="theme-switch">
+            <input id="theme_toggle" type="checkbox">
+            <span class="theme-switch__track"></span>
+          </label>
+        </li>
+        <li>
+          <a href="https://ranchimall.github.io/usdaiwallet/" target="_blank" rel="noopener" class="weight-700">
+            Open USDAI Wallet ↗
+          </a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="home_page">
+    <section id="homepage__hero-section">
+      <h3 class="h3 margin-bottom-1r">FLO Meme <br>Protection Zone</h3>
+      <p>Protect your memecoin value in USD. Deposits convert to <strong>USDAI</strong>, invest smartly into
+        <strong>NavierStok (NS)</strong> and RanchiMall assets, and unlock in safe parts.
+      </p>
+      <div class="hero__actions">
+        <a href="#submit_section" class="button button--hero-light">Submit Memecoins</a>
+        <a href="https://ranchimall.github.io/usdaiwallet/" target="_blank" rel="noopener"
+          class="button button--hero-outline">USDAI Wallet ↗</a>
+      </div>
+    </section>
+
+    <div class="search-bar-wrap">
+      <div class="search-input-box">
+        <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <path
+            d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+        </svg>
+        <input id="search_positions" type="search" placeholder="Search by FLO address or asset (press /)"
+          autocomplete="off">
+      </div>
+    </div>
+
+    <section class="stats-grid" aria-label="Zone Overview">
+      <div class="stat-card">
+        <span class="label">Total Inflow</span>
+        <span id="stat_inflow" class="stat-card__value">$0.00</span>
+        <span class="stat-card__sub">Protected USD base deposited</span>
+      </div>
+      <div class="stat-card">
+        <span class="label">Total Outflow</span>
+        <span id="stat_outflow" class="stat-card__value">$0.00</span>
+        <span class="stat-card__sub">Safe withdrawals released</span>
+      </div>
+      <div class="stat-card">
+        <span class="label">Current Zone Portfolio</span>
+        <span id="stat_portfolio" class="stat-card__value value--green">$0.00</span>
+        <span class="stat-card__sub">Backed by USDAI &amp; NavierStok (NS)</span>
+      </div>
+      <div class="stat-card">
+        <span class="label">Withdrawable Now</span>
+        <span id="stat_withdrawable" class="stat-card__value">$0.00</span>
+        <span class="stat-card__sub">Released in safe parts</span>
+      </div>
+    </section>
+
+    <section id="submit_section" class="section-grid">
+      <div class="panel-card">
+        <h4 class="h5 margin-bottom-0-5r">Submit Your Memecoins</h4>
+        <p class="margin-bottom-1r">Send memecoins or fresh USDAI to lock in your protected USD value.</p>
+
+        <div class="tabs" role="tablist">
+          <button type="button" class="tab-btn active" data-tab="meme">Submit Memecoin</button>
+          <button type="button" class="tab-btn" data-tab="fresh">Invest Fresh (USDAI)</button>
+        </div>
+
+        <div id="tab_meme">
+          <div class="label">RanchiMall Solana Deposit Address (sample)</div>
+          <div class="address-box">
+            <code id="sol_deposit_addr">7xKpQ9mR2vL8nT4wB6yC1dF3hJ5kM9pS2uV8zA4cE6gN</code>
+            <button type="button" class="button button--small copy-btn" data-copy-target="sol_deposit_addr">Copy</button>
+          </div>
+        </div>
+
+        <div id="tab_fresh" class="hidden">
+          <div class="label">Protected Zone FLO / USDAI Address (sample)</div>
+          <div class="address-box">
+            <code id="flo_deposit_addr">FPf8MQfD6Pwasw6z55TX9vFtUqTyKESTan</code>
+            <button type="button" class="button button--small copy-btn" data-copy-target="flo_deposit_addr">Copy</button>
+          </div>
+          <p class="margin-bottom-1r">Need USDAI? Convert or send via <a href="https://ranchimall.github.io/usdaiwallet/"
+              target="_blank" rel="noopener">USDAI Wallet ↗</a>.</p>
+        </div>
+
+        <form id="submit_protection_form" class="form-grid">
+          <div class="field">
+            <label for="input_flo_id">Your FLO Address</label>
+            <input id="input_flo_id" type="text" placeholder="FPf8MQfD6Pwasw6z55TX9vFtUqTyKESTan"
+              pattern="[0-9a-zA-Z]{34}" required>
+          </div>
+          <div class="form-row-2">
+            <div class="field" id="meme_select_wrap">
+              <label for="input_asset">Memecoin Submitted</label>
+              <select id="input_asset">
+                <option value="AKITA">AkitaInu (AKITA)</option>
+                <option value="TRUMP">Trumpcoin (TRUMP)</option>
+                <option value="PEPE">Pepe (PEPE)</option>
+                <option value="DOGE">Dogecoin (DOGE)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="input_usd">Value in USD ($)</label>
+              <input id="input_usd" type="number" min="1" step="0.01" placeholder="5.00" required>
+            </div>
+          </div>
+          <div class="flex align-items-center gap-0-5 flex-wrap">
+            <button type="submit" class="button--primary">Protect Value</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="panel-card">
+        <h4 class="h5 margin-bottom-0-5r">How Protection Works</h4>
+        <p>Simple rules that guard your base value and connect to NavierStok (NS).</p>
+        <div class="steps-list">
+          <div class="step-item">
+            <span class="step-num">1</span>
+            <div>
+              <div class="step-title">Convert to USDAI</div>
+              <div class="step-desc">Memecoins or fresh deposits are accounted in USD / USDAI immediately.</div>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-num">2</span>
+            <div>
+              <div class="step-title">Smart Asset Entry</div>
+              <div class="step-desc">Funds enter NavierStok (NS) &amp; RanchiMall assets at low, diversified prices.</div>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-num">3</span>
+            <div>
+              <div class="step-title">FLO Protected Tokens</div>
+              <div class="step-desc">You hold protected tokens tracking your base USD value as on deposit date.</div>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-num">4</span>
+            <div>
+              <div class="step-title">Safe Partial Releases</div>
+              <div class="step-desc">Withdrawals unlock in safe parts when the system allows, preventing dumps.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <header class="bond-list__header">
+      <h4 class="h4">Protected Positions</h4>
+      <button id="refresh_button" type="button" class="button margin-left-auto">Refresh / Sync</button>
+    </header>
+
+    <ul id="position_list"></ul>
+
+    <div id="position_empty_state" class="empty-state hidden">
+      <h4>No matching FLO addresses found</h4>
+      <p style="margin: 0.4rem auto 0;">Try clearing your search filter or submit a new sample deposit above.</p>
+    </div>
+  </main>
+
+  <div id="withdraw_modal" class="modal-backdrop hidden" role="dialog" aria-modal="true"
+    aria-labelledby="withdraw_modal_title">
+    <div class="modal-box">
+      <div class="flex align-items-center space-between">
+        <h4 id="withdraw_modal_title" class="h5">Withdraw Safe Amount</h4>
+        <button id="close_withdraw_modal" type="button" class="button button--small">✕</button>
+      </div>
+      <div>
+        <div class="label">FLO Address</div>
+        <div id="withdraw_flo_id" class="value value--mono"></div>
+      </div>
+      <div class="flex space-between">
+        <div>
+          <div class="label">Withdrawable Now</div>
+          <div id="withdraw_amount_display" class="value value--green"></div>
+        </div>
+        <div>
+          <div class="label">Protected Base</div>
+          <div id="withdraw_base_display" class="value"></div>
+        </div>
+      </div>
+      <form id="withdraw_form" class="form-grid">
+        <div class="field">
+          <label for="withdraw_priv_key">FLO Private Key (sample)</label>
+          <input id="withdraw_priv_key" type="password" placeholder="Enter private key to sign withdrawal" required>
+        </div>
+        <button type="submit" class="button--primary">Confirm Withdrawal</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="scripts/app.js"></script>
+</body>
+
+</html>
