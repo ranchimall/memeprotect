@@ -19,7 +19,7 @@ const SAMPLE_POSITIONS = [
   {
     id: "pz_tx_01",
     floId: "FPf8MQfD6Pwasw6z55TX9vFtUqTyKESTan",
-    sourceAsset: "Fresh USDT (Launchpad)",
+    sourceAsset: "USDT → USDAI",
     depositDate: "2026-12-28",
     investedUsd: 5.0,
     usdaiOwned: 5.0,
