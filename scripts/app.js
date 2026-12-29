@@ -26,7 +26,7 @@ const SAMPLE_POSITIONS = [
     tokensOwned: ["InternAttention 5000#"],
     portfolioUsd: 5.85,
     withdrawableUsd: 1.25,
-    allocation: "NavierStok (NS) + RanchiMall Assets",
+    allocation: "NavierStokes + RanchiMall Assets",
     releaseRule: "Safe partial release active (21% unlocked)"
   },
   {
@@ -39,7 +39,7 @@ const SAMPLE_POSITIONS = [
     tokensOwned: ["InternConsumption 5000#", "TengiConsumption 10000#"],
     portfolioUsd: 284.5,
     withdrawableUsd: 62.0,
-    allocation: "NavierStok (NS) + Attention Tokens",
+    allocation: "NavierStokes + Attention Tokens",
     releaseRule: "Safe partial release active (22% unlocked)"
   },
   {
@@ -52,7 +52,7 @@ const SAMPLE_POSITIONS = [
     tokensOwned: ["MessengerConsumption 12500#", "InternCashflow 3200#"],
     portfolioUsd: 768.2,
     withdrawableUsd: 0.0,
-    allocation: "USDAI Reserve + NavierStok (NS)",
+    allocation: "USDAI Reserve + NavierStokes",
     releaseRule: "Initial protection lock — awaiting safe window"
   }
 ];
@@ -267,7 +267,7 @@ function initEvents() {
       tokensOwned: pickRandomTokens(),
       portfolioUsd: usd,
       withdrawableUsd: 0,
-      allocation: "USDAI Reserve + NavierStok (NS)",
+      allocation: "USDAI Reserve + NavierStokes",
       releaseRule: "Initial protection lock — awaiting safe window"
     });
 
