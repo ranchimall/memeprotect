@@ -368,7 +368,6 @@ body[data-theme="dark"] .button--primary {
   background-image: url(../assets/bg-1.svg);
   background-color: #3f00ac;
   background-size: cover;
-  background-position: center;
 }
 
 #homepage__hero-section p {
