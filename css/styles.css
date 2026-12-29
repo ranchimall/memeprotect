@@ -589,6 +589,39 @@ body[data-theme="dark"] .button--primary {
   color: rgba(var(--text-color), 0.75);
 }
 
+.usdai-strip {
+  margin-bottom: 1.5rem;
+}
+
+.usdai-strip__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin-bottom: 0.85rem;
+}
+
+.usdai-flow-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 0.75rem;
+}
+
+.tab-note {
+  font-size: 0.82rem;
+  line-height: 1.45;
+  padding: 0.6rem 0.75rem;
+  border-radius: 0.35rem;
+  background-color: var(--accent-soft);
+  border: 1px solid rgba(81, 1, 220, 0.2);
+  margin-bottom: 0.9rem;
+}
+
+body[data-theme="dark"] .tab-note {
+  border-color: rgba(200, 168, 255, 0.25);
+}
+
 /* Positions List (matching blockchainbonds bond-transaction cards) */
 .bond-list__header {
   display: flex;
